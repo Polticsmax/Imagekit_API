@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# .env
+.env
+
+# uv.lock
+
+uv.lock
+
+# Streamlit
+.streamlit/
+
+# Media & Temp files (Prevent uvicorn reload loops)
+*.jpg
+*.jpeg
+*.png
+temp/
+uploads/
